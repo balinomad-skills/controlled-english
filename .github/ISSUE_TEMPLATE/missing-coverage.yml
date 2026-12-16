@@ -1,0 +1,43 @@
+name: Missing coverage
+description: A rule, topic, or writing situation this skill should cover but does not.
+title: "[gap] "
+labels: ["enhancement"]
+body:
+  - type: checkboxes
+    id: prior-art
+    attributes:
+      label: Existing reports
+      description: Check before filing.
+      options:
+        - label: I searched existing issues and the relevant `references/*.md` files and did not find this reported.
+          required: true
+  - type: textarea
+    id: gap
+    attributes:
+      label: What is missing
+      description: The rule, pattern, or common writing problem that has no coverage today.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters
+      description: How common is this in real prose, and what goes wrong without the guidance.
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Example passage
+      description: A short passage that shows the gap. Remove confidential details.
+      render: text
+    validations:
+      required: false
+  - type: input
+    id: existing-file
+    attributes:
+      label: Closest existing file
+      description: Which references/*.md file is this closest to, if any, or is it a new topic.
+      placeholder: references/word-choice.md
+    validations:
+      required: false
