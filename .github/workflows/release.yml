@@ -31,7 +31,7 @@ jobs:
           bash scripts/single-page.sh --output-dir "${release_asset_dir}"
 
       - name: Attach artifacts to release
-        uses: softprops/action-gh-release@v3.0.5
+        uses: softprops/action-gh-release@v3.0.6
         with:
           working_directory: ${{ steps.build_assets.outputs.release_asset_dir }}
           files: |
