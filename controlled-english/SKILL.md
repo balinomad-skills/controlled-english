@@ -5,7 +5,7 @@ description: |
 license: MIT
 metadata:
     version: 1.0.0
-    updated: 2026-12-08
+    updated: "2026-12-18"
 ---
 
 # Controlled English
@@ -18,7 +18,7 @@ Does not cover creative, marketing, or persuasive copy; those rely on variation,
 
 ## Pedigree and Limits
 
-This skill borrows the _approach_ of ASD-STE100 (Issue 9, January 2025): one word, one meaning; active voice; simple tenses; short sentences; capped noun clusters. It does not borrow the content. The official standard is copyright-restricted: reproduction requires written ASD authority, with narrow membership exemptions. Nothing in this skill quotes its rule text, examples, or dictionary. The U.S. Federal Plain Language Guidelines (plainlanguage.gov, mandated by the Plain Writing Act of 2010) are public domain and are drawn from more directly. This is not a certified STE-authoring tool and makes no aerospace or defense compliance claim.
+This skill borrows the _approach_ of ASD-STE100 (Issue 9, January 2025): one word, one meaning; active voice; simple tenses; short sentences; capped noun clusters. It does not borrow the content. The official standard is copyright-restricted: reproduction requires written ASD authority, with its defined exemptions. Nothing in this skill quotes its rule text, examples, or dictionary. The U.S. Federal Plain Language Guidelines (developed by the Plain Language Action and Information Network; the Plain Writing Act of 2010 requires U.S. federal agencies to use plain writing in covered documents) are public domain and are drawn from more directly. This is not a certified STE-authoring tool and makes no aerospace or defense compliance claim.
 
 ## Behavior (Always Applies)
 
