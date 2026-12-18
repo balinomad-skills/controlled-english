@@ -52,9 +52,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
       - uses: lycheeverse/lychee-action@v2.9.0
         with:
-          # Temporary: the release pages 404 until the first release exists.
-          # Remove this exclusion after the first release.
-          args: --no-progress --exclude=github.com/balinomad-skills/controlled-english/releases "**/*.md"
+          args: --no-progress "**/*.md"
           fail: true
 
   release-tools:
