@@ -1,7 +1,5 @@
 # Word Choice
 
-Reference file for the `controlled-english` skill. Covers the one-meaning-per-word rule, synonym rotation, and noun-cluster limits.
-
 ## One Word, One Meaning
 
 A word used with more than one sense in the same document forces the reader to resolve the ambiguity from context, and context does not always resolve it. Pick the sense the document needs and use the word only that way throughout.

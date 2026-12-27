@@ -1,7 +1,5 @@
 # Sentence Structure
 
-Reference file for the `controlled-english` skill. Covers active and passive voice, one idea per sentence, and ellipsis.
-
 ## Active Voice by Default
 
 Active voice states who or what performs the action; passive voice can omit the actor entirely, which is exactly the ambiguity this skill exists to remove. Default to active voice.

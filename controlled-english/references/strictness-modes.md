@@ -1,11 +1,5 @@
 # Strictness Levels
 
-Reference file for the `controlled-english` skill. Defines the STRICT and RELAXED strictness levels. A calling skill or direct user declares one level; this skill's tense and sentence-length rules apply according to that declaration.
-
-## Why Two Levels
-
-The two sources behind this skill disagree here. Technical standards bodies that demand zero ambiguity (such as ASD-STE100 Issue 9, January 2025) ban compound tenses and ban "-ing" as a verb form outright, because a maintenance technician must resolve a sentence's meaning with zero room for interpretation. General plain language guidelines (e.g., the U.S. Federal Plain Language Guidelines) ask only for active voice and short sentences; natural tense, including "-ing" forms, is not a problem for their target reader. Applying full STE strictness to narrative business prose reads stiff and unnatural; applying the relaxed level to a functional specification leaves room for exactly the kind of ambiguity this skill exists to prevent. Rather than pick one position for all writing, this skill exposes both and lets the caller choose.
-
 ## STRICT Level
 
 ### Verb Tense
@@ -48,7 +42,7 @@ Count words directly for any sentence close to either limit. Do not estimate; su
 
 ### Verb Tense
 
-No restriction beyond the `controlled-english` skill's universal rules (active voice, one idea per sentence). Compound tenses and "-ing" forms as verbs are both fine when they read naturally; "the company is expanding into three new markets" is not a violation.
+No restriction beyond the `controlled-english` skill's universal rules, such as active voice and one idea per sentence. Compound tenses and "-ing" forms as verbs are both fine when they read naturally; "the company is expanding into three new markets" is not a violation.
 
 ### Sentence Length
 

@@ -1,7 +1,5 @@
 # Paragraph Structure and Lists
 
-Reference file for the `controlled-english` skill. Covers paragraph limits, lists for sequences, and critical notices.
-
 ## One Topic Per Paragraph
 
 Each paragraph covers exactly one topic. If a second topic starts, start a new paragraph, even if the two topics are related.

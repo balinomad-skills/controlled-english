@@ -1,18 +1,16 @@
 # Spelling Conventions
 
-Reference file for the `controlled-english` skill. Covers spelling-convention detection, the session-start protocol, and the one-convention rule.
-
 ## One Convention Per Document
 
 A document uses one spelling convention throughout its own prose. British, American, Australian, Canadian, and Indian English differ in spelling. The skill preserves the document's convention rather than imposing one. The rule is fulfilled when every word in the document follows the same convention.
 
 ## Session-Start Protocol
 
-Execute Part 1 once when prose is first edited. Enforce Part 2 for the rest of the session.
+Execute Part 1 when the user first supplies a prose document for review, editing, or continuation. Execute Part 1 again only when later text conflicts with the established convention. If the user asks to write new prose, use American spelling and announce that choice. Enforce Part 2 for the rest of the session.
 
 ### Part 1: Detect the Convention
 
-Scan a representative sample in order of reliability:
+1. Scan a representative sample in order of reliability:
 
 | Source                  | What to read                                                   |
 | ----------------------- | -------------------------------------------------------------- |
@@ -21,7 +19,7 @@ Scan a representative sample in order of reliability:
 | Style guide or glossary | A declared convention in the project                           |
 | Metadata                | A `lang` or locale declaration, if present                     |
 
-Marker table:
+2. Match markers with this table:
 
 | Marker      | British-leaning                       | American-leaning                      |
 | ----------- | ------------------------------------- | ------------------------------------- |
@@ -32,7 +30,7 @@ Marker table:
 | -ll- / -l-  | `travelled`, `cancelled`              | `traveled`, `canceled`                |
 | -ogue / -og | `catalogue`, `dialogue`               | `catalog`, `dialog`                   |
 
-Decision:
+3. Apply the decision:
 
 - **Consistent British markers:** announce `Detected British spelling; preserving it.` Do not ask.
 - **Consistent American markers:** announce `Detected American spelling; preserving it.` Do not ask.
