@@ -1,7 +1,7 @@
 ---
 name: controlled-english
 description: |
-    Triggers whenever prose needs a clarity or ambiguity review (vague requirements, dense business prose, inconsistent terminology), or when a technical or business writing workflow needs a declared strictness level (STRICT or RELAXED). Also trigger on explicit requests to simplify, clarify, or de-ambiguate a passage. Applies the rules in this skill to professional writing: one meaning per word, no synonym rotation, active voice by default, one idea per sentence, capped noun clusters, and tense and sentence-length limits set by the strictness level. Adapted for general professional writing rather than aerospace maintenance. Keywords: plain language, controlled language, clarity, active voice, ambiguity, sentence length, noun cluster. Does not apply to creative, marketing, or persuasive copy, to AI-authorship-tell removal, or to visual formatting and layout.
+    Triggers on clarity or ambiguity reviews of prose and on writing tasks that need a declared strictness level (STRICT or RELAXED). Also triggers on requests to simplify, clarify, or de-ambiguate prose, and on vague wording, dense business prose, or inconsistent terminology. Checks and rewrites professional prose for one meaning per word, consistent terminology, active voice, and one idea per sentence. Enforces capped noun clusters and tense and sentence-length limits. Keywords: plain language, controlled language, clarity, active voice, ambiguity, sentence length, noun cluster. Does not apply to creative, marketing, or persuasive copy, removal of AI-authorship tells, or visual formatting and layout.
 license: MIT
 metadata:
     version: 1.0.0
@@ -18,7 +18,7 @@ Does not cover creative, marketing, or persuasive copy; those rely on variation,
 
 ## Pedigree and Limits
 
-This skill borrows the _approach_ of ASD-STE100 (Issue 9, January 2025): one word, one meaning; active voice; simple tenses; short sentences; capped noun clusters. It does not borrow the content. The official standard is copyright-restricted: reproduction requires written ASD authority, with its defined exemptions. Nothing in this skill quotes its rule text, examples, or dictionary. The U.S. Federal Plain Language Guidelines (developed by the Plain Language Action and Information Network; the Plain Writing Act of 2010 requires U.S. federal agencies to use plain writing in covered documents) are public domain and are drawn from more directly. This is not a certified STE-authoring tool and makes no aerospace or defense compliance claim.
+This skill borrows the _approach_ of ASD-STE100 (Issue 9, January 2025): one word, one meaning; active voice; simple tenses; short sentences; capped noun clusters. It does not borrow the content. The official standard is copyright-restricted: reproduction requires written ASD authority, with its defined exemptions. Nothing in this skill quotes its rule text, examples, or dictionary. The U.S. Federal Plain Language Guidelines (developed by the Plain Language Action and Information Network; the Plain Writing Act of 2010 requires U.S. federal agencies to use plain writing in covered documents) are public domain and are drawn from more directly. This is not a certified Simplified Technical English authoring tool and makes no aerospace or defense compliance claim.
 
 ## Behavior (Always Applies)
 
@@ -31,7 +31,7 @@ Wait for confirmation before applying any change that requires an assumption.
 
 ## Spelling Convention
 
-When prose is first edited, detect the document's spelling convention, announce it, and preserve it. Ask only when the sample is mixed or has no markers. Default to American and state the assumption. The user may override at any time. See `references/spelling.md`.
+When the user supplies a prose document for review, editing, or continuation, detect the document's spelling convention, announce it, and preserve it. Use American spelling when the sample has no markers and announce that choice. Ask which spelling convention to use only when the sample has mixed markers. The user may override at any time. See `references/spelling.md`.
 
 ## Classify Before Applying Sentence Rules
 
@@ -64,10 +64,9 @@ Short entry: a table cell reading "Validates and normalizes the payload" under a
 | Verb tense, sentence-length limits (set by the strictness level)                                    | `references/strictness-modes.md`    |
 | Paragraph structure, lists for sequences, critical notices                                          | `references/paragraph-and-lists.md` |
 | Spelling convention, dialect detection, one-convention rule                                         | `references/spelling.md`            |
-| Full clarity review on existing prose                                                               | all reference files                 |
-| General question about this skill's rules, no text provided                                         | `references/word-choice.md` only    |
+| General question about a specific rule, no text provided                                           | `references/word-choice.md` when no topic matches; otherwise the reference file for that rule |
 
-Load only what the task requires. Never pre-load all files.
+Load every reference file whose row matches the task. Never pre-load files before the task is known.
 
 ## Verification Pass
 
@@ -80,7 +79,7 @@ Word choice (`references/word-choice.md`):
 - No word is used with two different senses in the same document.
 - No synonym rotation; the same concept always uses the same term.
 - Every noun cluster over three words is either broken up or defined once in a glossary.
-- No hidden verb (nominalisation) paired with a weak verb such as "make a decision" or "perform an analysis."
+- No hidden verb (nominalization) paired with a weak verb such as "make a decision" or "perform an analysis."
 - Numbers, units, and dates are written consistently within the document.
 - Every abbreviation or acronym is expanded on first use.
 
